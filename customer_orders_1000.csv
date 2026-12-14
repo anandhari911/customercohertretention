@@ -1,0 +1,1001 @@
+OrderID,CustomerID,OrderDate,Product,Category,Quantity,Revenue,Country
+O00058,C1037,2025-01-01,Headphones,Accessories,3,8112.24,Australia
+O00105,C1059,2025-01-01,Printer,Electronics,1,8816.99,Australia
+O00387,C1213,2025-01-01,Printer,Electronics,1,10376.23,United States
+O00281,C1151,2025-01-02,Printer,Electronics,2,16577.6,Canada
+O00404,C1227,2025-01-02,Printer,Electronics,1,10752.7,Canada
+O00264,C1143,2025-01-03,Headphones,Accessories,1,2298.01,Canada
+O00232,C1127,2025-01-04,Monitor,Electronics,1,13302.53,United States
+O00036,C1023,2025-01-05,Printer,Electronics,1,8404.15,India
+O00272,C1146,2025-01-05,Mouse,Accessories,1,786.73,Canada
+O00062,C1039,2025-01-06,Keyboard,Accessories,2,3065.17,United States
+O00305,C1165,2025-01-06,Mouse,Accessories,3,2597.24,United Kingdom
+O00360,C1196,2025-01-06,Printer,Electronics,2,21349.57,United States
+O00011,C1006,2025-01-07,Office Chair,Furniture,2,17838.0,United States
+O00395,C1220,2025-01-07,Notebook,Stationery,2,271.32,United States
+O00436,C1247,2025-01-07,Notebook,Stationery,2,270.17,United States
+O00022,C1013,2025-01-08,Office Chair,Furniture,1,9560.83,India
+O00149,C1082,2025-01-09,Notebook,Stationery,1,132.98,Canada
+O00097,C1053,2025-01-10,Headphones,Accessories,1,2440.29,Australia
+O00313,C1171,2025-01-10,Office Chair,Furniture,1,7884.32,United States
+O00320,C1178,2025-01-10,Notebook,Stationery,1,118.5,Australia
+O00176,C1098,2025-01-11,Mouse,Accessories,1,693.26,United Kingdom
+O00215,C1119,2025-01-11,Mouse,Accessories,1,717.06,Australia
+O00345,C1189,2025-01-11,Mouse,Accessories,2,1406.53,Canada
+O00425,C1241,2025-01-11,Printer,Electronics,1,10246.91,Australia
+O00397,C1221,2025-01-12,Notebook,Stationery,1,129.73,Canada
+O00572,C1178,2025-01-12,Printer,Electronics,2,16445.29,India
+O00210,C1116,2025-01-14,Mouse,Accessories,2,1384.4,Canada
+O00364,C1198,2025-01-14,Office Chair,Furniture,1,8498.16,India
+O00048,C1032,2025-01-15,Headphones,Accessories,3,6638.48,India
+O00300,C1163,2025-01-15,Printer,Electronics,1,8582.05,United States
+O00390,C1216,2025-01-15,Monitor,Electronics,2,21885.16,Canada
+O00033,C1020,2025-01-16,Notebook,Stationery,1,131.86,United Kingdom
+O00351,C1192,2025-01-16,Keyboard,Accessories,1,1541.52,India
+O00375,C1207,2025-01-16,Monitor,Electronics,2,26325.14,United Kingdom
+O00878,C1227,2025-01-16,Keyboard,Accessories,2,2948.27,United Kingdom
+O00238,C1132,2025-01-17,Office Chair,Furniture,3,27951.87,Canada
+O00750,C1146,2025-01-17,Headphones,Accessories,1,2839.15,Canada
+O00308,C1167,2025-01-18,Printer,Electronics,3,24588.02,United States
+O00314,C1172,2025-01-18,Laptop,Electronics,1,58598.03,United States
+O00275,C1148,2025-01-19,Laptop,Electronics,1,58488.25,United Kingdom
+O00322,C1179,2025-01-19,Mouse,Accessories,3,2546.72,United Kingdom
+O00389,C1215,2025-01-19,Keyboard,Accessories,1,1593.01,United States
+O00429,C1244,2025-01-19,Mouse,Accessories,1,834.21,Canada
+O00025,C1016,2025-01-20,Laptop,Electronics,3,152178.04,India
+O00306,C1166,2025-01-20,Laptop,Electronics,3,178369.49,Australia
+O00407,C1229,2025-01-20,Office Chair,Furniture,1,8574.05,United States
+O00451,C1213,2025-01-20,Headphones,Accessories,2,5723.35,United Kingdom
+O00001,C1000,2025-01-21,Mouse,Accessories,3,2306.97,United States
+O00416,C1236,2025-01-22,Monitor,Electronics,3,36193.09,India
+O00104,C1058,2025-01-23,Laptop,Electronics,1,53624.06,United Kingdom
+O00433,C1246,2025-01-23,Laptop,Electronics,3,185136.96,Canada
+O00139,C1077,2025-01-24,Printer,Electronics,3,28232.89,Canada
+O00346,C1190,2025-01-24,Laptop,Electronics,3,175808.35,Australia
+O00206,C1113,2025-01-25,Laptop,Electronics,2,119919.26,United Kingdom
+O00236,C1130,2025-01-25,Laptop,Electronics,1,57297.63,United States
+O00146,C1080,2025-01-26,Notebook,Stationery,1,128.59,United Kingdom
+O00240,C1133,2025-01-26,Office Chair,Furniture,2,18505.68,India
+O00361,C1197,2025-01-26,Printer,Electronics,1,8110.33,United Kingdom
+O00489,C1080,2025-01-28,Headphones,Accessories,3,7603.62,Australia
+O00971,C1098,2025-01-28,Monitor,Electronics,2,21398.69,United States
+O00925,C1192,2025-01-29,Printer,Electronics,2,19280.84,United Kingdom
+O00458,C1247,2025-01-30,Notebook,Stationery,1,107.16,Australia
+O00586,C1148,2025-01-31,Laptop,Electronics,1,61325.2,United States
+O00083,C1048,2025-02-01,Monitor,Electronics,1,12730.92,United States
+O00352,C1193,2025-02-01,Mouse,Accessories,1,906.59,United Kingdom
+O00278,C1150,2025-02-02,Office Chair,Furniture,3,21767.2,Australia
+O00286,C1154,2025-02-02,Monitor,Electronics,1,10749.68,India
+O00956,C1150,2025-02-02,Office Chair,Furniture,3,26707.87,United States
+O00195,C1108,2025-02-03,Office Chair,Furniture,2,18894.19,Australia
+O00029,C1018,2025-02-04,Notebook,Stationery,1,106.72,Canada
+O00051,C1034,2025-02-05,Headphones,Accessories,1,2762.9,India
+O00185,C1102,2025-02-05,Headphones,Accessories,1,2626.71,United States
+O00438,C1249,2025-02-05,Headphones,Accessories,1,2316.39,United Kingdom
+O00039,C1025,2025-02-06,Laptop,Electronics,1,62009.89,Canada
+O00216,C1120,2025-02-06,Monitor,Electronics,3,33553.04,India
+O00332,C1182,2025-02-06,Printer,Electronics,1,9693.07,Canada
+O00511,C1182,2025-02-07,Notebook,Stationery,2,208.96,Canada
+O00583,C1190,2025-02-07,Keyboard,Accessories,2,3103.62,Australia
+O00019,C1011,2025-02-08,Laptop,Electronics,1,54779.86,Canada
+O00259,C1141,2025-02-09,Monitor,Electronics,3,37101.57,United States
+O00806,C1229,2025-02-09,Monitor,Electronics,2,25280.91,India
+O00203,C1112,2025-02-10,Keyboard,Accessories,3,4120.25,United Kingdom
+O00388,C1214,2025-02-10,Mouse,Accessories,1,894.3,Australia
+O00291,C1156,2025-02-11,Notebook,Stationery,1,114.41,Australia
+O00621,C1246,2025-02-11,Printer,Electronics,2,20040.59,United Kingdom
+O00035,C1022,2025-02-12,Headphones,Accessories,1,2570.83,United Kingdom
+O00106,C1059,2025-02-12,Mouse,Accessories,1,738.2,Australia
+O00290,C1155,2025-02-12,Laptop,Electronics,1,54283.03,United Kingdom
+O00849,C1229,2025-02-12,Mouse,Accessories,1,767.39,United States
+O00078,C1046,2025-02-13,Keyboard,Accessories,3,4476.47,Australia
+O00563,C1193,2025-02-13,Mouse,Accessories,1,727.75,United Kingdom
+O00946,C1058,2025-02-13,Mouse,Accessories,2,1658.31,Australia
+O00094,C1052,2025-02-15,Office Chair,Furniture,1,9012.25,Australia
+O00221,C1123,2025-02-15,Monitor,Electronics,2,20513.8,India
+O00862,C1039,2025-02-16,Laptop,Electronics,1,60193.79,United States
+O00024,C1015,2025-02-17,Office Chair,Furniture,3,28496.33,Australia
+O00319,C1177,2025-02-18,Monitor,Electronics,2,25957.4,United States
+O00299,C1162,2025-02-19,Laptop,Electronics,3,157211.19,Canada
+O00163,C1091,2025-02-20,Office Chair,Furniture,1,7359.66,India
+O00173,C1095,2025-02-20,Mouse,Accessories,1,815.38,Canada
+O00228,C1125,2025-02-20,Keyboard,Accessories,1,1469.63,United States
+O00310,C1169,2025-02-20,Office Chair,Furniture,2,16558.38,United States
+O00652,C1132,2025-02-20,Notebook,Stationery,3,343.25,United Kingdom
+O00391,C1217,2025-02-21,Monitor,Electronics,1,13071.06,Australia
+O00846,C1046,2025-02-21,Mouse,Accessories,1,730.26,Canada
+O00338,C1185,2025-02-22,Laptop,Electronics,1,61139.72,United Kingdom
+O00606,C1154,2025-02-22,Printer,Electronics,1,8317.18,Australia
+O00417,C1236,2025-02-23,Keyboard,Accessories,2,2560.63,India
+O00491,C1217,2025-02-23,Laptop,Electronics,3,140867.05,United Kingdom
+O00764,C1189,2025-02-23,Keyboard,Accessories,2,3218.24,India
+O00797,C1046,2025-02-23,Headphones,Accessories,3,7174.92,United States
+O00121,C1068,2025-02-24,Printer,Electronics,3,25119.46,United States
+O00265,C1144,2025-02-24,Headphones,Accessories,1,2520.08,Australia
+O00399,C1223,2025-02-24,Mouse,Accessories,1,747.81,United States
+O00151,C1084,2025-02-25,Office Chair,Furniture,1,8245.16,Canada
+O00153,C1085,2025-02-25,Headphones,Accessories,3,8272.48,Australia
+O00284,C1153,2025-02-25,Notebook,Stationery,3,322.26,United States
+O00510,C1162,2025-02-25,Notebook,Stationery,3,314.08,Australia
+O00522,C1190,2025-02-25,Laptop,Electronics,3,183758.96,United Kingdom
+O00903,C1085,2025-02-25,Keyboard,Accessories,1,1289.02,United Kingdom
+O00041,C1026,2025-02-26,Printer,Electronics,1,9540.54,Australia
+O00055,C1035,2025-02-26,Monitor,Electronics,1,13365.12,Australia
+O00384,C1212,2025-02-26,Office Chair,Furniture,3,23434.1,United Kingdom
+O00430,C1244,2025-02-26,Headphones,Accessories,2,5579.84,United Kingdom
+O00679,C1220,2025-02-26,Monitor,Electronics,2,23421.54,Canada
+O00897,C1095,2025-02-26,Office Chair,Furniture,2,17160.67,Australia
+O00901,C1130,2025-02-27,Keyboard,Accessories,3,4039.31,Canada
+O00059,C1037,2025-03-01,Notebook,Stationery,3,310.34,Australia
+O00321,C1178,2025-03-01,Laptop,Electronics,1,56023.15,India
+O00523,C1037,2025-03-01,Notebook,Stationery,3,341.43,Canada
+O00684,C1167,2025-03-01,Laptop,Electronics,3,181628.09,Canada
+O00716,C1084,2025-03-01,Headphones,Accessories,1,2261.3,Canada
+O00778,C1216,2025-03-01,Mouse,Accessories,2,1836.11,Canada
+O00005,C1002,2025-03-02,Monitor,Electronics,1,12611.33,United Kingdom
+O00126,C1070,2025-03-02,Notebook,Stationery,1,105.56,United States
+O00252,C1138,2025-03-02,Keyboard,Accessories,1,1351.37,United States
+O00447,C1148,2025-03-02,Headphones,Accessories,1,2745.26,India
+O00187,C1103,2025-03-03,Mouse,Accessories,3,2397.42,United Kingdom
+O00295,C1159,2025-03-04,Headphones,Accessories,1,2822.58,United States
+O00470,C1091,2025-03-04,Mouse,Accessories,1,908.99,India
+O00588,C1020,2025-03-04,Keyboard,Accessories,1,1472.57,Canada
+O00656,C1163,2025-03-04,Monitor,Electronics,3,31543.27,Canada
+O00811,C1053,2025-03-04,Keyboard,Accessories,1,1555.39,United Kingdom
+O00907,C1192,2025-03-04,Keyboard,Accessories,3,4239.72,India
+O00071,C1044,2025-03-05,Office Chair,Furniture,3,29290.3,United States
+O00276,C1148,2025-03-05,Keyboard,Accessories,1,1472.63,United States
+O00655,C1179,2025-03-05,Laptop,Electronics,2,95307.55,United Kingdom
+O00802,C1249,2025-03-05,Keyboard,Accessories,3,4041.54,Australia
+O00026,C1016,2025-03-06,Laptop,Electronics,1,49279.19,Australia
+O00060,C1038,2025-03-06,Notebook,Stationery,1,124.02,Australia
+O00128,C1071,2025-03-06,Laptop,Electronics,1,62578.98,United Kingdom
+O00168,C1093,2025-03-06,Mouse,Accessories,1,877.55,India
+O00369,C1203,2025-03-06,Notebook,Stationery,3,315.58,United Kingdom
+O00374,C1206,2025-03-06,Laptop,Electronics,1,50731.69,Australia
+O00376,C1208,2025-03-06,Printer,Electronics,3,30461.46,Australia
+O00052,C1034,2025-03-07,Headphones,Accessories,2,4432.88,United States
+O00235,C1129,2025-03-07,Keyboard,Accessories,1,1335.77,United Kingdom
+O00273,C1146,2025-03-07,Notebook,Stationery,1,104.58,United States
+O00333,C1182,2025-03-07,Laptop,Electronics,1,47890.78,India
+O00680,C1249,2025-03-07,Laptop,Electronics,3,172385.85,United States
+O00999,C1190,2025-03-07,Headphones,Accessories,2,5236.63,Canada
+O00545,C1000,2025-03-08,Notebook,Stationery,1,110.22,Canada
+O00088,C1050,2025-03-09,Printer,Electronics,2,20560.21,India
+O00297,C1161,2025-03-09,Monitor,Electronics,1,12629.33,United Kingdom
+O00833,C1082,2025-03-09,Keyboard,Accessories,1,1660.46,United States
+O00919,C1129,2025-03-09,Laptop,Electronics,3,142547.99,Australia
+O00043,C1028,2025-03-10,Printer,Electronics,3,32059.78,Australia
+O00459,C1143,2025-03-10,Mouse,Accessories,2,1625.65,India
+O00461,C1144,2025-03-10,Mouse,Accessories,2,1725.52,Australia
+O00571,C1018,2025-03-10,Printer,Electronics,2,17726.46,United States
+O00663,C1141,2025-03-10,Monitor,Electronics,3,32345.05,India
+O00012,C1007,2025-03-11,Printer,Electronics,2,19005.96,India
+O00120,C1067,2025-03-11,Keyboard,Accessories,3,4065.9,Canada
+O00156,C1087,2025-03-11,Laptop,Electronics,1,59908.93,India
+O00371,C1204,2025-03-11,Monitor,Electronics,2,22074.38,Canada
+O00396,C1220,2025-03-11,Monitor,Electronics,1,13209.11,Canada
+O00755,C1020,2025-03-11,Office Chair,Furniture,1,9070.17,India
+O00262,C1142,2025-03-13,Monitor,Electronics,1,12840.48,Canada
+O00315,C1173,2025-03-13,Mouse,Accessories,3,2709.34,India
+O00135,C1076,2025-03-14,Keyboard,Accessories,1,1703.51,India
+O00525,C1007,2025-03-14,Headphones,Accessories,2,5656.35,Canada
+O00141,C1078,2025-03-15,Office Chair,Furniture,1,8854.48,Canada
+O00336,C1184,2025-03-15,Laptop,Electronics,1,61374.52,United States
+O00353,C1193,2025-03-15,Office Chair,Furniture,3,22483.99,United Kingdom
+O00064,C1040,2025-03-16,Laptop,Electronics,3,154014.74,India
+O00117,C1065,2025-03-16,Keyboard,Accessories,2,3048.19,Canada
+O00204,C1112,2025-03-16,Office Chair,Furniture,2,19433.68,Australia
+O00889,C1113,2025-03-16,Laptop,Electronics,1,53141.98,United States
+O00964,C1185,2025-03-16,Monitor,Electronics,3,40997.09,United Kingdom
+O00049,C1032,2025-03-17,Notebook,Stationery,1,125.68,Canada
+O00102,C1057,2025-03-17,Mouse,Accessories,1,789.23,India
+O00158,C1089,2025-03-17,Notebook,Stationery,1,131.97,India
+O00243,C1134,2025-03-17,Headphones,Accessories,2,5405.29,United Kingdom
+O00582,C1000,2025-03-17,Monitor,Electronics,3,32592.29,United States
+O00949,C1192,2025-03-17,Notebook,Stationery,1,119.06,India
+O00211,C1116,2025-03-18,Office Chair,Furniture,3,25262.89,United States
+O00405,C1228,2025-03-18,Monitor,Electronics,3,35032.77,India
+O00169,C1094,2025-03-19,Laptop,Electronics,1,55839.99,United Kingdom
+O00426,C1242,2025-03-19,Monitor,Electronics,1,11615.7,United Kingdom
+O00445,C1173,2025-03-19,Notebook,Stationery,2,264.7,Canada
+O00124,C1069,2025-03-20,Office Chair,Furniture,1,8268.31,United States
+O00247,C1136,2025-03-20,Mouse,Accessories,1,910.04,India
+O00292,C1157,2025-03-20,Office Chair,Furniture,2,19188.73,Australia
+O00044,C1029,2025-03-21,Mouse,Accessories,2,1457.15,United States
+O00217,C1120,2025-03-21,Mouse,Accessories,1,710.55,Canada
+O00602,C1119,2025-03-21,Laptop,Electronics,1,47713.84,United Kingdom
+O00950,C1162,2025-03-21,Laptop,Electronics,2,104216.82,India
+O00993,C1133,2025-03-21,Office Chair,Furniture,1,8341.31,Australia
+O00209,C1115,2025-03-22,Mouse,Accessories,1,804.69,United States
+O00311,C1170,2025-03-22,Mouse,Accessories,1,820.2,Australia
+O00732,C1244,2025-03-22,Office Chair,Furniture,3,28534.04,India
+O00831,C1102,2025-03-22,Laptop,Electronics,3,186983.7,Australia
+O00063,C1039,2025-03-23,Mouse,Accessories,1,752.32,Australia
+O00082,C1047,2025-03-23,Office Chair,Furniture,1,7713.59,United Kingdom
+O00107,C1060,2025-03-23,Office Chair,Furniture,1,7577.42,India
+O00229,C1125,2025-03-23,Notebook,Stationery,1,129.93,Canada
+O00318,C1176,2025-03-23,Printer,Electronics,1,9126.3,United States
+O00437,C1248,2025-03-23,Keyboard,Accessories,1,1450.62,Canada
+O00707,C1193,2025-03-23,Notebook,Stationery,2,270.15,United States
+O00954,C1220,2025-03-23,Notebook,Stationery,3,396.42,Canada
+O00050,C1033,2025-03-24,Printer,Electronics,2,17942.31,United Kingdom
+O00756,C1182,2025-03-24,Headphones,Accessories,1,2516.5,India
+O00101,C1056,2025-03-25,Headphones,Accessories,1,2201.42,United States
+O00494,C1144,2025-03-25,Headphones,Accessories,2,4289.3,United Kingdom
+O00612,C1068,2025-03-25,Keyboard,Accessories,2,2568.13,India
+O00630,C1204,2025-03-25,Headphones,Accessories,2,4252.89,United States
+O00031,C1019,2025-03-26,Mouse,Accessories,2,1410.83,Canada
+O00164,C1091,2025-03-26,Mouse,Accessories,1,784.72,Australia
+O00398,C1222,2025-03-26,Notebook,Stationery,1,128.32,Canada
+O00410,C1232,2025-03-26,Monitor,Electronics,2,27368.93,Canada
+O00539,C1116,2025-03-26,Headphones,Accessories,2,5731.91,Canada
+O00779,C1223,2025-03-26,Headphones,Accessories,3,7832.77,United Kingdom
+O00541,C1212,2025-03-27,Office Chair,Furniture,3,25659.56,Canada
+O00771,C1095,2025-03-27,Keyboard,Accessories,2,2586.78,United Kingdom
+O00515,C1134,2025-03-28,Keyboard,Accessories,2,3108.03,United Kingdom
+O00520,C1112,2025-03-28,Laptop,Electronics,1,52174.96,United States
+O00478,C1015,2025-03-29,Mouse,Accessories,3,2725.11,Canada
+O00715,C1065,2025-03-29,Office Chair,Furniture,1,8956.41,India
+O00241,C1133,2025-03-30,Monitor,Electronics,3,38395.83,Australia
+O00339,C1185,2025-03-30,Office Chair,Furniture,1,8994.34,India
+O00769,C1071,2025-03-30,Keyboard,Accessories,3,4947.34,Australia
+O00791,C1216,2025-03-30,Printer,Electronics,3,24949.82,United Kingdom
+O00002,C1000,2025-03-31,Mouse,Accessories,3,2503.58,United States
+O00457,C1189,2025-03-31,Monitor,Electronics,3,31223.08,India
+O00569,C1035,2025-03-31,Laptop,Electronics,3,169893.49,Australia
+O00037,C1024,2025-04-01,Office Chair,Furniture,2,18790.77,Australia
+O00095,C1052,2025-04-01,Notebook,Stationery,1,116.13,United States
+O00408,C1230,2025-04-01,Keyboard,Accessories,1,1285.9,United States
+O00503,C1172,2025-04-01,Notebook,Stationery,1,106.86,Canada
+O00717,C1076,2025-04-01,Keyboard,Accessories,2,2746.57,India
+O00154,C1085,2025-04-02,Headphones,Accessories,3,8051.23,Australia
+O00372,C1205,2025-04-02,Monitor,Electronics,3,39489.13,Australia
+O00403,C1226,2025-04-02,Keyboard,Accessories,1,1379.65,United States
+O00018,C1010,2025-04-03,Notebook,Stationery,1,123.16,Canada
+O00323,C1179,2025-04-03,Keyboard,Accessories,1,1317.11,United States
+O00356,C1194,2025-04-03,Printer,Electronics,2,16343.1,United States
+O00030,C1018,2025-04-04,Monitor,Electronics,1,13539.23,India
+O00934,C1207,2025-04-05,Monitor,Electronics,1,11437.2,Canada
+O00969,C1022,2025-04-05,Printer,Electronics,1,9231.94,Australia
+O00998,C1094,2025-04-05,Notebook,Stationery,3,377.95,Canada
+O00381,C1211,2025-04-06,Notebook,Stationery,1,126.17,United Kingdom
+O00061,C1038,2025-04-07,Office Chair,Furniture,1,8796.59,India
+O00070,C1043,2025-04-07,Printer,Electronics,1,9027.27,United Kingdom
+O00160,C1090,2025-04-07,Laptop,Electronics,1,52580.07,Canada
+O00190,C1105,2025-04-07,Monitor,Electronics,3,35803.05,United Kingdom
+O00277,C1149,2025-04-07,Office Chair,Furniture,2,15702.39,Canada
+O00418,C1236,2025-04-07,Keyboard,Accessories,1,1686.31,India
+O00825,C1170,2025-04-07,Monitor,Electronics,3,40126.52,Australia
+O00848,C1056,2025-04-07,Monitor,Electronics,2,26655.97,Canada
+O00327,C1180,2025-04-08,Monitor,Electronics,1,13433.23,United States
+O00439,C1249,2025-04-08,Monitor,Electronics,2,25126.43,India
+O00610,C1206,2025-04-08,Office Chair,Furniture,1,8879.73,Canada
+O00633,C1056,2025-04-08,Headphones,Accessories,1,2821.7,Australia
+O00074,C1045,2025-04-09,Keyboard,Accessories,1,1614.9,India
+O00370,C1203,2025-04-09,Monitor,Electronics,3,40867.18,Australia
+O00442,C1229,2025-04-09,Keyboard,Accessories,3,4082.07,United States
+O00040,C1025,2025-04-10,Laptop,Electronics,3,184931.33,Australia
+O00177,C1099,2025-04-10,Laptop,Electronics,1,48762.49,Canada
+O00196,C1109,2025-04-10,Office Chair,Furniture,1,9527.62,United Kingdom
+O00673,C1130,2025-04-10,Mouse,Accessories,2,1536.03,United Kingdom
+O00754,C1178,2025-04-10,Keyboard,Accessories,3,4516.26,India
+O00783,C1154,2025-04-10,Printer,Electronics,1,8896.9,India
+O00830,C1214,2025-04-10,Notebook,Stationery,3,318.03,India
+O00885,C1130,2025-04-10,Notebook,Stationery,1,109.95,United States
+O00066,C1041,2025-04-11,Monitor,Electronics,1,11012.13,India
+O00131,C1074,2025-04-11,Printer,Electronics,1,9228.84,India
+O00009,C1004,2025-04-12,Printer,Electronics,1,10255.25,United States
+O00047,C1031,2025-04-12,Printer,Electronics,1,8563.18,Canada
+O00309,C1168,2025-04-12,Printer,Electronics,3,27867.05,Canada
+O00649,C1214,2025-04-12,Monitor,Electronics,2,27199.46,Australia
+O00820,C1133,2025-04-12,Notebook,Stationery,3,342.76,India
+O00935,C1112,2025-04-12,Headphones,Accessories,1,2642.04,United States
+O00021,C1012,2025-04-13,Keyboard,Accessories,3,5034.82,United States
+O00347,C1191,2025-04-13,Laptop,Electronics,1,53420.56,Australia
+O00148,C1081,2025-04-14,Monitor,Electronics,1,10652.91,Australia
+O00193,C1107,2025-04-14,Headphones,Accessories,1,2285.74,United States
+O00599,C1144,2025-04-14,Laptop,Electronics,3,162561.51,United States
+O00006,C1002,2025-04-15,Headphones,Accessories,1,2749.51,Canada
+O00010,C1005,2025-04-15,Office Chair,Furniture,1,9401.18,United States
+O00839,C1018,2025-04-15,Printer,Electronics,2,19637.8,United Kingdom
+O00412,C1233,2025-04-16,Notebook,Stationery,3,398.27,United Kingdom
+O00753,C1149,2025-04-16,Monitor,Electronics,3,32183.53,United States
+O00986,C1161,2025-04-16,Keyboard,Accessories,3,4572.93,India
+O00068,C1042,2025-04-17,Office Chair,Furniture,3,28455.98,Canada
+O00233,C1128,2025-04-17,Printer,Electronics,3,28228.38,India
+O00260,C1141,2025-04-17,Headphones,Accessories,2,4357.78,United States
+O00624,C1018,2025-04-17,Monitor,Electronics,2,23040.55,United Kingdom
+O00945,C1082,2025-04-17,Printer,Electronics,3,24698.6,United States
+O00065,C1040,2025-04-18,Laptop,Electronics,1,53810.4,Canada
+O00103,C1057,2025-04-18,Keyboard,Accessories,1,1415.66,India
+O00129,C1072,2025-04-18,Monitor,Electronics,2,27488.89,Australia
+O00366,C1200,2025-04-18,Notebook,Stationery,1,125.58,India
+O00738,C1050,2025-04-18,Office Chair,Furniture,1,9621.96,United Kingdom
+O00780,C1019,2025-04-18,Monitor,Electronics,1,12130.75,Canada
+O00916,C1196,2025-04-18,Office Chair,Furniture,3,28708.97,United States
+O00084,C1049,2025-04-19,Headphones,Accessories,1,2675.32,United Kingdom
+O00205,C1112,2025-04-19,Laptop,Electronics,1,47560.44,United Kingdom
+O00027,C1016,2025-04-20,Notebook,Stationery,1,123.58,Canada
+O00239,C1132,2025-04-20,Mouse,Accessories,2,1498.17,United States
+O00365,C1199,2025-04-20,Headphones,Accessories,3,7764.76,India
+O00657,C1148,2025-04-20,Office Chair,Furniture,1,8173.8,United Kingdom
+O00629,C1167,2025-04-21,Keyboard,Accessories,3,3975.55,United Kingdom
+O00867,C1112,2025-04-21,Notebook,Stationery,2,233.61,Canada
+O00218,C1121,2025-04-22,Keyboard,Accessories,1,1437.36,India
+O00224,C1124,2025-04-22,Keyboard,Accessories,3,4225.0,United States
+O00597,C1115,2025-04-22,Printer,Electronics,3,24995.67,United States
+O00543,C1247,2025-04-23,Laptop,Electronics,3,181712.06,India
+O00544,C1241,2025-04-23,Laptop,Electronics,3,163687.03,India
+O00719,C1102,2025-04-23,Headphones,Accessories,3,8022.72,India
+O00777,C1163,2025-04-23,Keyboard,Accessories,1,1353.71,Australia
+O00136,C1076,2025-04-24,Monitor,Electronics,3,32366.63,Australia
+O00186,C1102,2025-04-24,Headphones,Accessories,1,2834.14,Australia
+O00301,C1163,2025-04-24,Office Chair,Furniture,1,9590.55,India
+O00434,C1246,2025-04-24,Keyboard,Accessories,1,1548.96,Canada
+O00770,C1025,2025-04-24,Office Chair,Furniture,1,9338.28,United States
+O00079,C1046,2025-04-25,Office Chair,Furniture,2,18795.28,United Kingdom
+O00133,C1075,2025-04-25,Monitor,Electronics,1,12756.88,United Kingdom
+O00245,C1135,2025-04-25,Printer,Electronics,3,24489.13,Australia
+O00263,C1142,2025-04-25,Notebook,Stationery,1,122.52,Australia
+O00316,C1174,2025-04-25,Office Chair,Furniture,3,23612.8,United States
+O00548,C1163,2025-04-25,Monitor,Electronics,3,31836.01,Australia
+O00020,C1011,2025-04-26,Monitor,Electronics,1,12258.22,Australia
+O00125,C1069,2025-04-26,Laptop,Electronics,2,124367.59,United States
+O00130,C1073,2025-04-26,Monitor,Electronics,1,13244.87,Canada
+O00140,C1077,2025-04-26,Printer,Electronics,1,10698.9,Canada
+O00406,C1228,2025-04-26,Notebook,Stationery,1,135.51,United Kingdom
+O00845,C1159,2025-04-26,Headphones,Accessories,2,5272.7,Canada
+O00045,C1029,2025-04-27,Notebook,Stationery,1,106.76,Australia
+O00514,C1180,2025-04-27,Notebook,Stationery,3,361.21,India
+O00709,C1236,2025-04-27,Laptop,Electronics,2,111727.83,Canada
+O00772,C1068,2025-04-27,Headphones,Accessories,3,6621.68,Australia
+O00089,C1050,2025-04-28,Printer,Electronics,2,20714.97,Canada
+O00443,C1170,2025-04-28,Office Chair,Furniture,1,8981.69,India
+O00933,C1020,2025-04-28,Printer,Electronics,3,32239.43,United States
+O00307,C1166,2025-04-29,Laptop,Electronics,1,57577.79,India
+O00747,C1004,2025-04-29,Office Chair,Furniture,1,9087.05,United Kingdom
+O00354,C1193,2025-04-30,Mouse,Accessories,1,875.78,Australia
+O00109,C1061,2025-05-01,Notebook,Stationery,3,306.51,United Kingdom
+O00304,C1164,2025-05-01,Keyboard,Accessories,1,1315.38,Canada
+O00335,C1183,2025-05-01,Laptop,Electronics,1,50622.61,Australia
+O00377,C1209,2025-05-01,Mouse,Accessories,1,815.71,United States
+O00499,C1082,2025-05-01,Laptop,Electronics,2,94777.85,India
+O00913,C1163,2025-05-01,Printer,Electronics,3,30226.09,Canada
+O00401,C1225,2025-05-02,Printer,Electronics,2,19816.05,Australia
+O00601,C1070,2025-05-02,Headphones,Accessories,1,2866.13,India
+O00007,C1003,2025-05-03,Printer,Electronics,1,10317.73,Canada
+O00096,C1052,2025-05-03,Headphones,Accessories,1,2225.78,United States
+O00165,C1092,2025-05-03,Monitor,Electronics,1,11126.83,Canada
+O00312,C1170,2025-05-03,Keyboard,Accessories,1,1693.32,Australia
+O00341,C1187,2025-05-03,Office Chair,Furniture,2,18490.58,United States
+O00552,C1151,2025-05-03,Headphones,Accessories,3,8565.03,India
+O00853,C1169,2025-05-03,Notebook,Stationery,1,109.72,United States
+O00962,C1173,2025-05-03,Mouse,Accessories,1,720.83,United States
+O00147,C1080,2025-05-04,Monitor,Electronics,3,38373.65,United States
+O00201,C1111,2025-05-04,Mouse,Accessories,3,2547.48,Canada
+O00774,C1183,2025-05-04,Printer,Electronics,2,19874.41,Australia
+O00152,C1084,2025-05-05,Headphones,Accessories,3,7373.87,Canada
+O00237,C1131,2025-05-05,Mouse,Accessories,3,2260.18,Australia
+O00248,C1136,2025-05-05,Monitor,Electronics,2,24976.03,United Kingdom
+O00844,C1193,2025-05-05,Keyboard,Accessories,2,2858.94,Australia
+O00108,C1060,2025-05-06,Headphones,Accessories,1,2266.24,India
+O00324,C1179,2025-05-06,Headphones,Accessories,2,4549.69,Canada
+O00421,C1239,2025-05-06,Monitor,Electronics,1,12176.0,Australia
+O00688,C1168,2025-05-06,Notebook,Stationery,1,134.95,Canada
+O00150,C1083,2025-05-07,Keyboard,Accessories,2,3369.29,Canada
+O00155,C1086,2025-05-07,Printer,Electronics,1,9744.99,United Kingdom
+O00220,C1122,2025-05-07,Notebook,Stationery,1,115.29,Australia
+O00287,C1154,2025-05-07,Mouse,Accessories,2,1382.74,United States
+O00385,C1212,2025-05-07,Mouse,Accessories,1,913.28,Canada
+O00495,C1019,2025-05-07,Keyboard,Accessories,1,1511.1,United Kingdom
+O00056,C1036,2025-05-08,Mouse,Accessories,3,2182.71,Canada
+O00170,C1094,2025-05-08,Printer,Electronics,1,8150.75,Canada
+O00344,C1188,2025-05-08,Mouse,Accessories,1,796.91,United Kingdom
+O00440,C1249,2025-05-08,Monitor,Electronics,1,10774.18,Canada
+O00628,C1138,2025-05-08,Office Chair,Furniture,1,8806.29,United Kingdom
+O00266,C1144,2025-05-09,Keyboard,Accessories,2,3323.97,United States
+O00373,C1205,2025-05-09,Headphones,Accessories,1,2844.7,Australia
+O00534,C1154,2025-05-09,Office Chair,Furniture,3,28223.11,India
+O00686,C1037,2025-05-09,Notebook,Stationery,2,225.24,Australia
+O00253,C1138,2025-05-10,Monitor,Electronics,2,22277.07,United States
+O00765,C1056,2025-05-10,Keyboard,Accessories,3,4546.87,Canada
+O00997,C1174,2025-05-10,Printer,Electronics,3,26773.95,United States
+O00122,C1068,2025-05-11,Printer,Electronics,3,31625.65,Australia
+O00178,C1099,2025-05-11,Mouse,Accessories,3,2583.08,India
+O00379,C1210,2025-05-11,Monitor,Electronics,1,11810.19,Canada
+O00502,C1044,2025-05-11,Office Chair,Furniture,3,24082.45,United States
+O00585,C1196,2025-05-11,Printer,Electronics,3,26784.97,United States
+O00279,C1150,2025-05-12,Printer,Electronics,2,21313.64,Australia
+O00285,C1153,2025-05-12,Laptop,Electronics,2,104711.29,Canada
+O00570,C1193,2025-05-12,Office Chair,Furniture,1,9321.42,India
+O00034,C1021,2025-05-13,Mouse,Accessories,1,888.2,Canada
+O00175,C1097,2025-05-13,Keyboard,Accessories,2,2742.68,Australia
+O00685,C1109,2025-05-13,Mouse,Accessories,1,821.86,United Kingdom
+O00296,C1160,2025-05-14,Mouse,Accessories,1,885.31,Australia
+O00362,C1197,2025-05-14,Printer,Electronics,1,9520.49,India
+O00473,C1220,2025-05-14,Keyboard,Accessories,1,1670.74,Australia
+O00819,C1044,2025-05-14,Keyboard,Accessories,1,1421.68,United States
+O00003,C1001,2025-05-15,Laptop,Electronics,3,184459.5,Canada
+O00888,C1247,2025-05-15,Headphones,Accessories,2,5273.73,India
+O00317,C1175,2025-05-16,Laptop,Electronics,2,118200.98,Australia
+O00400,C1224,2025-05-16,Headphones,Accessories,3,8581.7,Australia
+O00427,C1243,2025-05-16,Monitor,Electronics,2,20864.09,United Kingdom
+O00432,C1245,2025-05-16,Office Chair,Furniture,3,23545.24,United States
+O00490,C1196,2025-05-16,Keyboard,Accessories,2,3213.71,India
+O00620,C1141,2025-05-16,Keyboard,Accessories,1,1583.52,United States
+O00161,C1090,2025-05-17,Keyboard,Accessories,2,3298.91,Australia
+O00213,C1118,2025-05-17,Office Chair,Furniture,1,8397.26,Canada
+O00274,C1147,2025-05-17,Headphones,Accessories,3,7859.97,United Kingdom
+O00357,C1194,2025-05-17,Notebook,Stationery,2,272.44,United States
+O00482,C1118,2025-05-17,Keyboard,Accessories,1,1360.83,India
+O00509,C1035,2025-05-17,Mouse,Accessories,2,1827.57,Canada
+O00653,C1083,2025-05-17,Monitor,Electronics,2,23511.05,India
+O00702,C1159,2025-05-17,Printer,Electronics,1,9895.45,United Kingdom
+O00072,C1044,2025-05-18,Printer,Electronics,1,10034.85,United Kingdom
+O00179,C1100,2025-05-18,Headphones,Accessories,1,2423.14,Canada
+O00419,C1237,2025-05-18,Headphones,Accessories,3,7666.15,United Kingdom
+O00282,C1152,2025-05-19,Mouse,Accessories,1,791.34,United Kingdom
+O00298,C1161,2025-05-19,Keyboard,Accessories,1,1431.99,United Kingdom
+O00348,C1191,2025-05-19,Office Chair,Furniture,2,17802.4,United States
+O00358,C1195,2025-05-19,Printer,Electronics,1,8350.75,Canada
+O00449,C1074,2025-05-19,Laptop,Electronics,1,52588.67,United States
+O00977,C1082,2025-05-19,Mouse,Accessories,3,2305.3,Australia
+O00038,C1024,2025-05-20,Office Chair,Furniture,1,7687.82,Australia
+O00119,C1066,2025-05-20,Office Chair,Furniture,1,8551.59,Canada
+O00132,C1074,2025-05-21,Printer,Electronics,1,8664.42,Canada
+O00188,C1103,2025-05-21,Monitor,Electronics,1,13031.94,India
+O00850,C1048,2025-05-21,Headphones,Accessories,1,2436.34,United States
+O00174,C1096,2025-05-22,Laptop,Electronics,3,163512.82,Australia
+O00293,C1157,2025-05-22,Headphones,Accessories,2,4917.41,India
+O00331,C1181,2025-05-22,Monitor,Electronics,1,13749.71,United Kingdom
+O00795,C1214,2025-05-22,Office Chair,Furniture,1,8923.85,India
+O00067,C1041,2025-05-23,Office Chair,Furniture,1,9015.11,United States
+O00194,C1107,2025-05-23,Mouse,Accessories,1,762.59,India
+O00847,C1004,2025-05-23,Printer,Electronics,2,16558.05,United Kingdom
+O00895,C1067,2025-05-23,Notebook,Stationery,2,230.19,India
+O00983,C1195,2025-05-23,Printer,Electronics,2,17900.65,United States
+O00613,C1012,2025-05-24,Notebook,Stationery,3,407.05,Canada
+O00751,C1129,2025-05-24,Monitor,Electronics,2,22148.01,Canada
+O00816,C1119,2025-05-24,Monitor,Electronics,2,21950.57,United States
+O00249,C1137,2025-05-25,Headphones,Accessories,1,2816.42,Australia
+O00328,C1180,2025-05-25,Office Chair,Furniture,3,22277.39,United Kingdom
+O00776,C1167,2025-05-25,Laptop,Electronics,3,161085.13,Australia
+O00080,C1046,2025-05-26,Office Chair,Furniture,1,8722.17,Australia
+O00134,C1075,2025-05-26,Mouse,Accessories,3,2669.69,Canada
+O00191,C1105,2025-05-26,Office Chair,Furniture,2,17546.78,Australia
+O00535,C1132,2025-05-26,Mouse,Accessories,2,1704.19,Australia
+O00799,C1115,2025-05-27,Laptop,Electronics,2,93553.82,Canada
+O00921,C1191,2025-05-27,Headphones,Accessories,3,6916.67,Canada
+O00937,C1204,2025-05-27,Laptop,Electronics,3,181110.71,Canada
+O00966,C1152,2025-05-27,Keyboard,Accessories,1,1321.07,India
+O00463,C1212,2025-05-28,Laptop,Electronics,1,48556.54,India
+O00595,C1165,2025-05-28,Mouse,Accessories,3,2223.61,Australia
+O00471,C1060,2025-05-29,Keyboard,Accessories,3,5037.64,United Kingdom
+O00554,C1056,2025-05-29,Printer,Electronics,3,26850.29,India
+O00616,C1019,2025-05-29,Notebook,Stationery,3,389.0,Australia
+O00961,C1067,2025-05-29,Printer,Electronics,1,8808.32,United States
+O00222,C1123,2025-05-30,Office Chair,Furniture,1,8485.5,United States
+O00488,C1083,2025-05-30,Laptop,Electronics,1,56643.71,India
+O00546,C1178,2025-05-30,Mouse,Accessories,1,893.31,United Kingdom
+O00635,C1178,2025-05-30,Headphones,Accessories,3,7074.89,Canada
+O00790,C1243,2025-05-30,Laptop,Electronics,1,53865.05,United Kingdom
+O00829,C1173,2025-05-30,Mouse,Accessories,2,1376.76,United Kingdom
+O00464,C1245,2025-05-31,Keyboard,Accessories,1,1630.79,Canada
+O00645,C1175,2025-05-31,Monitor,Electronics,1,11433.68,United Kingdom
+O00824,C1212,2025-05-31,Printer,Electronics,2,16869.58,Australia
+O00852,C1215,2025-05-31,Headphones,Accessories,3,7361.42,United States
+O00032,C1019,2025-06-01,Mouse,Accessories,2,1823.79,United States
+O00113,C1063,2025-06-01,Keyboard,Accessories,2,2835.44,India
+O00182,C1101,2025-06-01,Office Chair,Furniture,1,8904.82,United States
+O00355,C1193,2025-06-01,Monitor,Electronics,3,39269.21,Canada
+O00413,C1234,2025-06-01,Keyboard,Accessories,1,1542.43,Canada
+O00456,C1184,2025-06-01,Laptop,Electronics,1,62210.75,United States
+O00028,C1017,2025-06-02,Mouse,Accessories,3,2205.35,India
+O00143,C1079,2025-06-02,Notebook,Stationery,1,119.02,Canada
+O00337,C1184,2025-06-02,Laptop,Electronics,2,116112.08,Canada
+O00302,C1163,2025-06-03,Office Chair,Furniture,1,7325.88,Australia
+O00013,C1008,2025-06-04,Laptop,Electronics,1,61741.58,Australia
+O00090,C1050,2025-06-04,Monitor,Electronics,1,11044.33,India
+O00114,C1064,2025-06-04,Office Chair,Furniture,1,9513.12,India
+O00198,C1110,2025-06-04,Keyboard,Accessories,1,1360.21,United States
+O00242,C1133,2025-06-04,Headphones,Accessories,1,2389.04,Australia
+O00258,C1140,2025-06-04,Laptop,Electronics,1,48180.74,Australia
+O00342,C1187,2025-06-04,Notebook,Stationery,2,268.26,United Kingdom
+O00368,C1202,2025-06-04,Keyboard,Accessories,1,1475.37,Australia
+O00665,C1137,2025-06-04,Office Chair,Furniture,1,7864.05,United States
+O00681,C1108,2025-06-04,Mouse,Accessories,3,2306.02,United States
+O00069,C1042,2025-06-05,Mouse,Accessories,3,2402.62,Canada
+O00127,C1070,2025-06-05,Printer,Electronics,1,8867.62,Australia
+O00225,C1124,2025-06-05,Mouse,Accessories,1,726.84,Canada
+O00420,C1238,2025-06-05,Monitor,Electronics,3,37662.18,Canada
+O00446,C1140,2025-06-05,Printer,Electronics,1,8939.51,United Kingdom
+O00735,C1190,2025-06-05,Printer,Electronics,2,18685.56,United States
+O00906,C1128,2025-06-05,Printer,Electronics,1,10670.39,Australia
+O00023,C1014,2025-06-06,Headphones,Accessories,1,2839.67,Canada
+O00231,C1126,2025-06-06,Headphones,Accessories,1,2732.46,Canada
+O00479,C1081,2025-06-06,Headphones,Accessories,1,2606.25,United States
+O00504,C1093,2025-06-06,Headphones,Accessories,2,5532.75,India
+O00870,C1151,2025-06-06,Keyboard,Accessories,3,3924.49,Australia
+O00979,C1035,2025-06-06,Headphones,Accessories,2,5487.85,Australia
+O00015,C1009,2025-06-07,Mouse,Accessories,1,862.04,Australia
+O00157,C1088,2025-06-07,Mouse,Accessories,3,2344.42,India
+O00733,C1233,2025-06-07,Headphones,Accessories,3,8612.13,United Kingdom
+O00871,C1100,2025-06-07,Laptop,Electronics,3,183756.99,India
+O00886,C1246,2025-06-07,Headphones,Accessories,3,7497.37,Canada
+O00963,C1160,2025-06-07,Laptop,Electronics,2,95907.72,Australia
+O00212,C1117,2025-06-08,Monitor,Electronics,1,13282.42,Canada
+O00394,C1219,2025-06-08,Mouse,Accessories,2,1606.74,Canada
+O00466,C1152,2025-06-08,Keyboard,Accessories,1,1398.41,United Kingdom
+O00472,C1236,2025-06-08,Headphones,Accessories,3,6633.38,United Kingdom
+O00766,C1234,2025-06-08,Laptop,Electronics,3,155345.3,United States
+O00008,C1003,2025-06-09,Notebook,Stationery,1,130.11,Canada
+O00137,C1076,2025-06-09,Keyboard,Accessories,1,1368.47,India
+O00189,C1104,2025-06-09,Monitor,Electronics,2,23975.45,United Kingdom
+O00267,C1145,2025-06-09,Monitor,Electronics,2,22801.56,Canada
+O00431,C1244,2025-06-09,Monitor,Electronics,1,12534.41,India
+O00697,C1000,2025-06-09,Laptop,Electronics,1,54577.86,United Kingdom
+O00832,C1234,2025-06-09,Printer,Electronics,2,21832.38,Canada
+O00246,C1135,2025-06-10,Monitor,Electronics,1,10383.17,Australia
+O00367,C1201,2025-06-10,Laptop,Electronics,1,60922.94,Canada
+O00757,C1194,2025-06-10,Mouse,Accessories,1,882.08,United States
+O00409,C1231,2025-06-11,Laptop,Electronics,1,48209.24,Australia
+O00828,C1026,2025-06-11,Printer,Electronics,3,31705.37,United Kingdom
+O00881,C1143,2025-06-11,Monitor,Electronics,3,32217.13,United Kingdom
+O00914,C1203,2025-06-11,Mouse,Accessories,2,1458.1,United States
+O00192,C1106,2025-06-12,Notebook,Stationery,3,308.59,Australia
+O00505,C1003,2025-06-12,Office Chair,Furniture,3,21752.49,United States
+O00863,C1241,2025-06-12,Monitor,Electronics,3,35311.46,United States
+O00477,C1039,2025-06-13,Laptop,Electronics,1,52338.48,United States
+O00575,C1135,2025-06-13,Keyboard,Accessories,3,4039.02,India
+O00893,C1047,2025-06-13,Mouse,Accessories,2,1704.0,United States
+O00053,C1034,2025-06-14,Office Chair,Furniture,1,7256.37,Canada
+O00092,C1051,2025-06-14,Keyboard,Accessories,2,2819.05,Australia
+O00110,C1062,2025-06-14,Printer,Electronics,1,10352.76,United Kingdom
+O00560,C1117,2025-06-14,Laptop,Electronics,2,122192.09,Australia
+O00995,C1111,2025-06-14,Keyboard,Accessories,1,1587.78,Canada
+O00294,C1158,2025-06-15,Laptop,Electronics,3,156283.11,India
+O00640,C1070,2025-06-15,Monitor,Electronics,1,12067.33,United Kingdom
+O00046,C1030,2025-06-16,Headphones,Accessories,3,8176.99,United States
+O00142,C1078,2025-06-16,Laptop,Electronics,1,51384.79,Australia
+O00382,C1211,2025-06-16,Mouse,Accessories,1,802.67,India
+O00822,C1030,2025-06-16,Monitor,Electronics,2,22365.17,India
+O00904,C1154,2025-06-16,Notebook,Stationery,3,340.24,India
+O00057,C1036,2025-06-17,Laptop,Electronics,3,172735.32,Australia
+O00207,C1114,2025-06-17,Office Chair,Furniture,1,8042.87,India
+O00902,C1175,2025-06-17,Monitor,Electronics,2,22096.74,United Kingdom
+O00197,C1109,2025-06-18,Laptop,Electronics,1,60568.35,Australia
+O00234,C1128,2025-06-18,Mouse,Accessories,1,724.49,United States
+O00723,C1105,2025-06-18,Printer,Electronics,1,8632.95,India
+O00450,C1201,2025-06-19,Mouse,Accessories,2,1393.71,United Kingdom
+O00634,C1105,2025-06-19,Mouse,Accessories,3,2411.42,Canada
+O00892,C1164,2025-06-19,Keyboard,Accessories,2,2976.94,Australia
+O00931,C1118,2025-06-19,Keyboard,Accessories,3,4060.52,Canada
+O00073,C1044,2025-06-20,Mouse,Accessories,2,1546.16,Australia
+O00099,C1055,2025-06-20,Keyboard,Accessories,1,1631.39,United States
+O00288,C1154,2025-06-20,Keyboard,Accessories,1,1473.48,India
+O00334,C1182,2025-06-20,Office Chair,Furniture,2,15919.11,India
+O00422,C1239,2025-06-20,Mouse,Accessories,1,869.81,Canada
+O00500,C1005,2025-06-20,Monitor,Electronics,1,12218.16,United Kingdom
+O00562,C1066,2025-06-20,Office Chair,Furniture,3,28831.96,United Kingdom
+O00693,C1152,2025-06-20,Office Chair,Furniture,3,27783.01,United States
+O00894,C1090,2025-06-20,Printer,Electronics,3,30958.66,Canada
+O00973,C1215,2025-06-20,Office Chair,Furniture,2,14974.99,United Kingdom
+O00159,C1089,2025-06-21,Office Chair,Furniture,1,8304.91,United States
+O00162,C1090,2025-06-21,Printer,Electronics,3,26974.22,United States
+O00386,C1212,2025-06-21,Laptop,Electronics,1,50869.56,Australia
+O00042,C1027,2025-06-22,Monitor,Electronics,1,11037.25,United States
+O00423,C1240,2025-06-22,Laptop,Electronics,2,113105.17,Australia
+O00978,C1064,2025-06-22,Keyboard,Accessories,3,5062.89,Australia
+O00987,C1018,2025-06-22,Notebook,Stationery,2,204.88,United Kingdom
+O00004,C1001,2025-06-23,Printer,Electronics,2,18810.31,India
+O00256,C1139,2025-06-23,Mouse,Accessories,1,813.03,United Kingdom
+O00340,C1186,2025-06-23,Mouse,Accessories,3,2072.31,United Kingdom
+O00392,C1218,2025-06-23,Laptop,Electronics,1,54096.88,Australia
+O00587,C1021,2025-06-23,Office Chair,Furniture,3,22140.35,Canada
+O00701,C1009,2025-06-23,Monitor,Electronics,1,12085.62,United Kingdom
+O00785,C1186,2025-06-23,Keyboard,Accessories,1,1490.51,United Kingdom
+O00359,C1195,2025-06-24,Mouse,Accessories,1,715.0,Australia
+O00589,C1220,2025-06-24,Printer,Electronics,1,10902.9,Canada
+O00746,C1238,2025-06-24,Office Chair,Furniture,2,15099.88,Australia
+O00821,C1016,2025-06-24,Mouse,Accessories,3,2184.48,United Kingdom
+O00349,C1191,2025-06-25,Office Chair,Furniture,2,17721.89,United Kingdom
+O00415,C1235,2025-06-25,Notebook,Stationery,1,110.01,Australia
+O00428,C1243,2025-06-25,Keyboard,Accessories,1,1718.41,United Kingdom
+O00453,C1016,2025-06-25,Laptop,Electronics,1,48014.54,India
+O00485,C1136,2025-06-25,Monitor,Electronics,1,12922.66,Australia
+O00556,C1105,2025-06-25,Notebook,Stationery,1,129.57,India
+O00592,C1141,2025-06-25,Printer,Electronics,1,10411.22,United States
+O00876,C1171,2025-06-25,Laptop,Electronics,2,110178.12,United Kingdom
+O00909,C1062,2025-06-25,Laptop,Electronics,2,116724.4,Australia
+O00943,C1145,2025-06-25,Monitor,Electronics,1,13500.1,United Kingdom
+O00098,C1054,2025-06-26,Printer,Electronics,3,28752.58,Australia
+O00244,C1134,2025-06-26,Mouse,Accessories,1,825.53,United Kingdom
+O00627,C1202,2025-06-26,Notebook,Stationery,1,136.17,United Kingdom
+O00667,C1245,2025-06-26,Keyboard,Accessories,2,3266.82,Australia
+O00704,C1159,2025-06-26,Headphones,Accessories,1,2871.75,Canada
+O00767,C1160,2025-06-26,Office Chair,Furniture,1,8735.13,United Kingdom
+O00856,C1117,2025-06-26,Keyboard,Accessories,3,4241.63,Canada
+O00618,C1091,2025-06-27,Keyboard,Accessories,1,1696.02,United Kingdom
+O00674,C1020,2025-06-27,Headphones,Accessories,1,2535.37,Canada
+O00517,C1124,2025-06-28,Notebook,Stationery,1,107.55,United States
+O00584,C1087,2025-06-28,Laptop,Electronics,1,48272.25,Canada
+O00879,C1229,2025-06-28,Monitor,Electronics,2,25410.33,United Kingdom
+O00695,C1035,2025-06-29,Office Chair,Furniture,2,17015.53,India
+O00915,C1241,2025-06-29,Mouse,Accessories,1,801.57,United Kingdom
+O00666,C1203,2025-06-30,Laptop,Electronics,1,50408.0,Canada
+O00789,C1031,2025-06-30,Office Chair,Furniture,3,28387.32,United States
+O00843,C1191,2025-06-30,Printer,Electronics,1,9799.75,United Kingdom
+O00622,C1215,2025-07-01,Notebook,Stationery,1,136.53,Canada
+O00834,C1193,2025-07-01,Monitor,Electronics,3,38451.77,United Kingdom
+O00842,C1046,2025-07-01,Keyboard,Accessories,3,3919.72,Canada
+O00912,C1130,2025-07-01,Printer,Electronics,2,16399.99,India
+O00118,C1065,2025-07-02,Office Chair,Furniture,1,8952.93,United States
+O00480,C1172,2025-07-02,Notebook,Stationery,2,238.81,Australia
+O00781,C1224,2025-07-02,Printer,Electronics,2,18767.42,Australia
+O00166,C1092,2025-07-03,Keyboard,Accessories,2,3003.76,United States
+O00329,C1180,2025-07-03,Monitor,Electronics,1,11467.63,India
+O00555,C1222,2025-07-03,Keyboard,Accessories,2,3288.09,United Kingdom
+O00782,C1221,2025-07-03,Printer,Electronics,3,31616.05,United Kingdom
+O00230,C1125,2025-07-04,Printer,Electronics,1,10455.11,United Kingdom
+O00908,C1049,2025-07-04,Notebook,Stationery,2,270.2,India
+O00985,C1098,2025-07-04,Printer,Electronics,3,32701.45,United States
+O00411,C1232,2025-07-05,Office Chair,Furniture,1,9578.3,United Kingdom
+O00484,C1033,2025-07-05,Keyboard,Accessories,2,3071.12,Canada
+O00670,C1052,2025-07-05,Laptop,Electronics,1,51919.87,United Kingdom
+O00992,C1198,2025-07-05,Printer,Electronics,2,16978.05,India
+O00219,C1121,2025-07-06,Mouse,Accessories,1,774.09,United States
+O00303,C1163,2025-07-06,Laptop,Electronics,2,102538.9,United Kingdom
+O00658,C1054,2025-07-06,Mouse,Accessories,1,917.71,United States
+O00953,C1077,2025-07-06,Keyboard,Accessories,1,1330.87,Canada
+O00615,C1055,2025-07-07,Monitor,Electronics,1,11740.13,United Kingdom
+O00085,C1049,2025-07-08,Headphones,Accessories,2,4769.74,India
+O00283,C1152,2025-07-08,Office Chair,Furniture,3,27291.22,India
+O00982,C1081,2025-07-08,Headphones,Accessories,1,2274.79,United Kingdom
+O00984,C1125,2025-07-08,Keyboard,Accessories,2,3326.4,United States
+O00075,C1045,2025-07-09,Monitor,Electronics,1,10742.42,United States
+O00014,C1008,2025-07-10,Monitor,Electronics,2,22314.26,Canada
+O00435,C1246,2025-07-10,Printer,Electronics,1,8707.56,United Kingdom
+O00343,C1187,2025-07-11,Printer,Electronics,1,9659.25,United Kingdom
+O00402,C1225,2025-07-11,Notebook,Stationery,1,115.38,United Kingdom
+O00660,C1210,2025-07-11,Mouse,Accessories,1,702.86,India
+O00980,C1213,2025-07-11,Monitor,Electronics,3,36835.26,Canada
+O00183,C1101,2025-07-12,Keyboard,Accessories,1,1419.32,Australia
+O00576,C1222,2025-07-12,Headphones,Accessories,2,4569.01,India
+O00609,C1155,2025-07-12,Mouse,Accessories,3,2056.77,United Kingdom
+O00793,C1007,2025-07-12,Notebook,Stationery,3,331.31,Canada
+O00081,C1046,2025-07-13,Laptop,Electronics,3,157109.24,United States
+O00268,C1145,2025-07-13,Monitor,Electronics,1,10658.01,United States
+O00932,C1103,2025-07-13,Monitor,Electronics,2,27118.14,India
+O00955,C1235,2025-07-13,Mouse,Accessories,3,2178.32,India
+O00441,C1190,2025-07-14,Keyboard,Accessories,3,4043.94,United Kingdom
+O00568,C1085,2025-07-14,Headphones,Accessories,1,2607.05,Canada
+O00682,C1083,2025-07-14,Notebook,Stationery,1,121.45,United Kingdom
+O00810,C1008,2025-07-14,Mouse,Accessories,1,784.31,Australia
+O00927,C1181,2025-07-14,Keyboard,Accessories,2,3379.73,India
+O00115,C1064,2025-07-15,Laptop,Electronics,3,166791.92,India
+O00989,C1239,2025-07-15,Monitor,Electronics,3,34347.17,United Kingdom
+O00826,C1027,2025-07-16,Office Chair,Furniture,2,17949.26,India
+O00859,C1034,2025-07-16,Monitor,Electronics,3,33561.68,India
+O00138,C1076,2025-07-17,Keyboard,Accessories,3,3985.59,India
+O00363,C1197,2025-07-17,Monitor,Electronics,1,11099.37,United Kingdom
+O00605,C1165,2025-07-17,Printer,Electronics,2,20165.41,United States
+O00625,C1211,2025-07-17,Office Chair,Furniture,1,9275.94,United Kingdom
+O00654,C1017,2025-07-17,Headphones,Accessories,2,5032.83,India
+O00380,C1210,2025-07-18,Keyboard,Accessories,1,1487.35,United Kingdom
+O00579,C1026,2025-07-18,Keyboard,Accessories,3,4224.94,Canada
+O00939,C1171,2025-07-18,Mouse,Accessories,2,1721.62,Canada
+O00972,C1243,2025-07-18,Keyboard,Accessories,3,4447.03,United Kingdom
+O00567,C1061,2025-07-19,Monitor,Electronics,1,12606.4,Australia
+O00642,C1216,2025-07-19,Keyboard,Accessories,1,1368.31,Australia
+O00729,C1006,2025-07-19,Headphones,Accessories,2,5460.38,United States
+O00773,C1226,2025-07-19,Monitor,Electronics,2,24393.98,United States
+O00254,C1138,2025-07-20,Mouse,Accessories,2,1764.19,United Kingdom
+O00699,C1019,2025-07-20,Mouse,Accessories,2,1570.25,United States
+O00786,C1005,2025-07-20,Printer,Electronics,1,8128.73,Canada
+O00123,C1068,2025-07-21,Printer,Electronics,1,8657.53,India
+O00600,C1039,2025-07-21,Monitor,Electronics,2,22283.92,United Kingdom
+O00643,C1078,2025-07-21,Office Chair,Furniture,3,22737.21,Australia
+O00703,C1008,2025-07-21,Laptop,Electronics,3,166806.08,United States
+O00016,C1009,2025-07-22,Monitor,Electronics,2,23511.07,United Kingdom
+O00564,C1062,2025-07-22,Notebook,Stationery,2,248.28,United Kingdom
+O00798,C1131,2025-07-22,Headphones,Accessories,1,2669.28,United Kingdom
+O00836,C1042,2025-07-22,Office Chair,Furniture,3,29152.92,Canada
+O00994,C1036,2025-07-22,Printer,Electronics,1,8778.25,Canada
+O00199,C1110,2025-07-23,Keyboard,Accessories,1,1317.43,Australia
+O00325,C1179,2025-07-23,Keyboard,Accessories,1,1712.43,India
+O00393,C1218,2025-07-23,Laptop,Electronics,2,121256.96,Australia
+O00661,C1211,2025-07-23,Keyboard,Accessories,1,1597.24,India
+O00875,C1079,2025-07-23,Laptop,Electronics,1,54390.27,Australia
+O00910,C1122,2025-07-23,Office Chair,Furniture,1,7654.39,United Kingdom
+O00214,C1118,2025-07-24,Office Chair,Furniture,1,9125.27,United Kingdom
+O00559,C1097,2025-07-24,Printer,Electronics,1,10372.07,United Kingdom
+O00573,C1167,2025-07-24,Keyboard,Accessories,1,1386.18,United Kingdom
+O00710,C1151,2025-07-24,Keyboard,Accessories,3,3983.6,United States
+O00835,C1198,2025-07-24,Monitor,Electronics,2,23281.53,Canada
+O00171,C1094,2025-07-26,Office Chair,Furniture,1,8758.97,United Kingdom
+O00805,C1175,2025-07-26,Printer,Electronics,3,31247.75,India
+O00872,C1109,2025-07-26,Keyboard,Accessories,3,4358.04,United States
+O00928,C1070,2025-07-26,Office Chair,Furniture,1,7929.43,United Kingdom
+O00532,C1085,2025-07-27,Printer,Electronics,3,30209.84,United States
+O00948,C1080,2025-07-27,Headphones,Accessories,3,8387.15,United States
+O00474,C1075,2025-07-28,Headphones,Accessories,2,4656.38,United States
+O00487,C1118,2025-07-28,Keyboard,Accessories,3,4795.23,Australia
+O00537,C1242,2025-07-28,Laptop,Electronics,2,117199.8,Canada
+O00566,C1088,2025-07-28,Keyboard,Accessories,1,1554.82,Australia
+O00815,C1180,2025-07-28,Keyboard,Accessories,2,2672.42,United Kingdom
+O00538,C1007,2025-07-29,Monitor,Electronics,2,25305.88,Australia
+O00807,C1165,2025-07-29,Printer,Electronics,3,29970.73,Australia
+O00873,C1001,2025-07-29,Mouse,Accessories,1,712.79,Canada
+O00498,C1112,2025-07-30,Printer,Electronics,1,10280.47,United States
+O00501,C1233,2025-07-30,Notebook,Stationery,1,113.45,Canada
+O00664,C1060,2025-07-30,Keyboard,Accessories,3,5080.19,India
+O00728,C1176,2025-07-30,Monitor,Electronics,2,26110.17,Australia
+O00922,C1054,2025-07-30,Keyboard,Accessories,2,2771.21,United Kingdom
+O01000,C1156,2025-07-30,Headphones,Accessories,1,2571.73,Australia
+O00383,C1211,2025-07-31,Headphones,Accessories,1,2781.8,United Kingdom
+O00647,C1231,2025-07-31,Mouse,Accessories,1,722.68,Canada
+O00787,C1168,2025-07-31,Office Chair,Furniture,3,22674.44,United States
+O00838,C1210,2025-07-31,Laptop,Electronics,2,99022.79,United States
+O00929,C1060,2025-08-01,Keyboard,Accessories,2,2957.48,United Kingdom
+O00959,C1078,2025-08-02,Office Chair,Furniture,1,7537.14,Canada
+O00970,C1081,2025-08-02,Notebook,Stationery,2,217.26,Canada
+O00742,C1226,2025-08-03,Office Chair,Furniture,3,23216.87,India
+O00743,C1222,2025-08-03,Laptop,Electronics,1,60610.94,Canada
+O00250,C1137,2025-08-04,Printer,Electronics,1,8557.03,United Kingdom
+O00261,C1141,2025-08-04,Office Chair,Furniture,2,19150.59,United States
+O00623,C1222,2025-08-04,Notebook,Stationery,2,221.01,Canada
+O00855,C1004,2025-08-04,Laptop,Electronics,3,161565.19,India
+O00091,C1050,2025-08-06,Office Chair,Furniture,1,7236.48,Australia
+O00223,C1123,2025-08-06,Monitor,Electronics,1,12187.79,United States
+O00516,C1016,2025-08-06,Laptop,Electronics,1,60952.67,Australia
+O00724,C1150,2025-08-08,Keyboard,Accessories,1,1359.04,India
+O00794,C1248,2025-08-08,Printer,Electronics,2,19877.65,United Kingdom
+O00841,C1105,2025-08-08,Office Chair,Furniture,2,16728.66,India
+O00677,C1185,2025-08-09,Mouse,Accessories,2,1417.01,United States
+O00880,C1060,2025-08-09,Office Chair,Furniture,1,7790.85,United States
+O00905,C1172,2025-08-09,Office Chair,Furniture,2,16822.02,United States
+O00226,C1124,2025-08-10,Laptop,Electronics,2,106795.03,Australia
+O00414,C1234,2025-08-10,Office Chair,Furniture,1,8661.0,Canada
+O00476,C1202,2025-08-10,Office Chair,Furniture,1,7427.26,India
+O00641,C1230,2025-08-10,Notebook,Stationery,3,329.53,United States
+O00167,C1092,2025-08-11,Printer,Electronics,2,18247.05,United States
+O00469,C1086,2025-08-11,Monitor,Electronics,1,12065.9,India
+O00714,C1186,2025-08-11,Notebook,Stationery,1,118.18,United Kingdom
+O00280,C1150,2025-08-12,Mouse,Accessories,3,2436.23,Canada
+O00662,C1066,2025-08-12,Printer,Electronics,2,19218.84,United Kingdom
+O00968,C1199,2025-08-12,Mouse,Accessories,1,726.31,India
+O00528,C1022,2025-08-13,Office Chair,Furniture,2,16032.85,United Kingdom
+O00698,C1106,2025-08-13,Laptop,Electronics,1,53928.95,Canada
+O00804,C1230,2025-08-13,Keyboard,Accessories,1,1348.24,Australia
+O00269,C1145,2025-08-14,Mouse,Accessories,1,787.11,Australia
+O00330,C1180,2025-08-14,Mouse,Accessories,1,721.89,India
+O00378,C1209,2025-08-14,Laptop,Electronics,2,121242.97,United Kingdom
+O00553,C1080,2025-08-14,Printer,Electronics,1,10461.02,United States
+O00683,C1220,2025-08-14,Office Chair,Furniture,1,7411.78,Canada
+O00521,C1110,2025-08-15,Laptop,Electronics,2,102213.11,United States
+O00763,C1226,2025-08-15,Headphones,Accessories,2,5562.53,United Kingdom
+O00868,C1073,2025-08-15,Mouse,Accessories,3,2606.51,United States
+O00923,C1037,2025-08-15,Mouse,Accessories,3,2154.56,Australia
+O00144,C1079,2025-08-16,Headphones,Accessories,1,2257.93,United Kingdom
+O00758,C1127,2025-08-16,Keyboard,Accessories,2,3198.13,India
+O00801,C1129,2025-08-16,Laptop,Electronics,2,126174.81,Canada
+O00507,C1034,2025-08-17,Headphones,Accessories,2,4554.02,United States
+O00792,C1135,2025-08-17,Printer,Electronics,3,30495.1,Australia
+O00988,C1089,2025-08-17,Headphones,Accessories,2,4525.9,United Kingdom
+O00648,C1053,2025-08-18,Mouse,Accessories,3,2670.54,India
+O00705,C1063,2025-08-18,Printer,Electronics,1,9818.52,United States
+O00076,C1045,2025-08-19,Keyboard,Accessories,1,1683.2,Australia
+O00208,C1114,2025-08-19,Mouse,Accessories,2,1682.97,India
+O00468,C1197,2025-08-19,Notebook,Stationery,2,250.66,India
+O00594,C1025,2025-08-19,Headphones,Accessories,1,2555.14,Australia
+O00086,C1049,2025-08-20,Laptop,Electronics,1,59576.16,India
+O00861,C1111,2025-08-20,Printer,Electronics,2,18640.06,Canada
+O00644,C1023,2025-08-21,Office Chair,Furniture,3,25577.77,United States
+O00608,C1172,2025-08-22,Headphones,Accessories,2,4773.51,India
+O00202,C1111,2025-08-23,Monitor,Electronics,1,11590.83,United States
+O00326,C1179,2025-08-23,Notebook,Stationery,1,113.07,Canada
+O00675,C1122,2025-08-23,Printer,Electronics,1,8910.16,Australia
+O00890,C1227,2025-08-23,Keyboard,Accessories,1,1611.97,Australia
+O00990,C1071,2025-08-23,Keyboard,Accessories,1,1293.01,United Kingdom
+O00257,C1139,2025-08-24,Office Chair,Furniture,1,8815.04,Canada
+O00626,C1036,2025-08-24,Notebook,Stationery,2,237.84,India
+O00454,C1200,2025-08-25,Headphones,Accessories,2,5316.14,Canada
+O00591,C1102,2025-08-25,Headphones,Accessories,2,5207.43,United States
+O00942,C1139,2025-08-25,Monitor,Electronics,1,12189.17,United States
+O00557,C1156,2025-08-26,Monitor,Electronics,2,26989.0,Canada
+O00676,C1077,2025-08-26,Monitor,Electronics,2,27361.1,Australia
+O00718,C1141,2025-08-26,Office Chair,Furniture,3,25933.44,India
+O00486,C1239,2025-08-27,Monitor,Electronics,1,13593.03,India
+O00180,C1100,2025-08-28,Office Chair,Furniture,1,8043.77,India
+O00054,C1034,2025-08-30,Laptop,Electronics,1,60369.09,United States
+O00580,C1009,2025-08-30,Printer,Electronics,3,26978.39,Australia
+O00911,C1239,2025-08-30,Keyboard,Accessories,2,2746.33,Canada
+O00184,C1101,2025-08-31,Keyboard,Accessories,1,1317.59,United Kingdom
+O00497,C1185,2025-08-31,Mouse,Accessories,1,800.72,India
+O00736,C1043,2025-08-31,Office Chair,Furniture,1,8428.05,Canada
+O00965,C1190,2025-08-31,Monitor,Electronics,2,23100.82,United States
+O00866,C1180,2025-09-01,Office Chair,Furniture,3,27141.32,United States
+O00918,C1081,2025-09-02,Monitor,Electronics,2,24662.42,United Kingdom
+O00255,C1138,2025-09-03,Notebook,Stationery,1,126.7,Canada
+O00350,C1191,2025-09-03,Printer,Electronics,2,19213.79,Canada
+O00475,C1237,2025-09-03,Laptop,Electronics,1,48423.68,Australia
+O00529,C1198,2025-09-03,Monitor,Electronics,2,24376.8,United States
+O00898,C1138,2025-09-03,Office Chair,Furniture,2,17793.53,Canada
+O00492,C1243,2025-09-04,Notebook,Stationery,1,123.76,Australia
+O00837,C1245,2025-09-04,Keyboard,Accessories,3,4005.75,United Kingdom
+O00891,C1029,2025-09-04,Headphones,Accessories,1,2417.25,United States
+O00632,C1130,2025-09-05,Notebook,Stationery,3,411.24,United States
+O00734,C1225,2025-09-06,Laptop,Electronics,1,47986.21,India
+O00741,C1203,2025-09-06,Printer,Electronics,3,31272.24,United Kingdom
+O00784,C1191,2025-09-06,Office Chair,Furniture,3,29295.37,Australia
+O00887,C1158,2025-09-06,Mouse,Accessories,3,2551.32,Australia
+O00857,C1163,2025-09-07,Headphones,Accessories,1,2850.21,United States
+O00957,C1137,2025-09-08,Laptop,Electronics,1,47645.8,Canada
+O00251,C1137,2025-09-09,Mouse,Accessories,1,708.83,India
+O00951,C1131,2025-09-12,Monitor,Electronics,1,13768.32,United Kingdom
+O00462,C1077,2025-09-13,Headphones,Accessories,3,8463.54,Canada
+O00840,C1108,2025-09-13,Office Chair,Furniture,1,8104.15,India
+O00960,C1041,2025-09-13,Headphones,Accessories,1,2457.29,Australia
+O00981,C1232,2025-09-13,Mouse,Accessories,2,1819.64,Canada
+O00547,C1183,2025-09-14,Headphones,Accessories,2,4745.04,United Kingdom
+O00689,C1122,2025-09-14,Keyboard,Accessories,2,3243.73,Australia
+O00768,C1063,2025-09-14,Mouse,Accessories,2,1473.69,India
+O00996,C1180,2025-09-14,Printer,Electronics,1,9043.1,United Kingdom
+O00550,C1036,2025-09-15,Keyboard,Accessories,1,1499.23,Canada
+O00590,C1144,2025-09-15,Printer,Electronics,3,30468.77,Australia
+O00762,C1194,2025-09-15,Laptop,Electronics,2,108955.15,United Kingdom
+O00813,C1186,2025-09-15,Printer,Electronics,3,25134.55,United Kingdom
+O00639,C1173,2025-09-16,Office Chair,Furniture,1,9431.85,United States
+O00726,C1140,2025-09-16,Headphones,Accessories,3,8533.13,United Kingdom
+O00727,C1182,2025-09-16,Keyboard,Accessories,2,3167.28,Australia
+O00467,C1134,2025-09-17,Printer,Electronics,1,8471.16,Canada
+O00530,C1117,2025-09-17,Office Chair,Furniture,3,27999.37,United States
+O00917,C1093,2025-09-19,Headphones,Accessories,2,5202.51,Canada
+O00100,C1055,2025-09-20,Office Chair,Furniture,2,16685.77,Australia
+O00513,C1204,2025-09-21,Office Chair,Furniture,2,17030.48,United Kingdom
+O00759,C1036,2025-09-21,Mouse,Accessories,1,804.54,Canada
+O00578,C1062,2025-09-22,Mouse,Accessories,2,1542.4,India
+O00713,C1228,2025-09-23,Mouse,Accessories,3,2363.14,India
+O00745,C1218,2025-09-23,Printer,Electronics,3,24380.88,India
+O00093,C1051,2025-09-24,Notebook,Stationery,1,116.29,India
+O00533,C1049,2025-09-24,Notebook,Stationery,1,109.51,Canada
+O00672,C1129,2025-09-24,Mouse,Accessories,3,2386.0,Australia
+O00270,C1145,2025-09-25,Laptop,Electronics,1,59279.13,Australia
+O00700,C1117,2025-09-25,Office Chair,Furniture,1,9539.62,India
+O00111,C1062,2025-09-26,Laptop,Electronics,2,100639.74,United States
+O00920,C1195,2025-09-26,Office Chair,Furniture,1,9509.11,India
+O00077,C1045,2025-09-27,Laptop,Electronics,2,103137.96,United Kingdom
+O00460,C1121,2025-09-27,Notebook,Stationery,3,365.94,United Kingdom
+O00690,C1152,2025-09-27,Printer,Electronics,1,9755.09,United Kingdom
+O00940,C1084,2025-09-27,Laptop,Electronics,1,56674.21,Australia
+O00976,C1088,2025-09-27,Monitor,Electronics,2,25085.75,India
+O00636,C1009,2025-09-28,Mouse,Accessories,2,1428.81,India
+O00646,C1072,2025-09-28,Monitor,Electronics,3,31388.85,India
+O00967,C1086,2025-09-28,Laptop,Electronics,2,109356.95,India
+O00561,C1185,2025-09-29,Headphones,Accessories,1,2340.13,United States
+O00814,C1026,2025-09-29,Printer,Electronics,2,19998.47,United Kingdom
+O00941,C1203,2025-09-29,Laptop,Electronics,2,114046.78,United States
+O00172,C1094,2025-10-01,Monitor,Electronics,2,23414.32,United Kingdom
+O00483,C1209,2025-10-01,Notebook,Stationery,1,105.25,United States
+O00752,C1188,2025-10-01,Notebook,Stationery,3,386.43,Australia
+O00017,C1009,2025-10-02,Notebook,Stationery,1,125.39,United States
+O00465,C1243,2025-10-02,Mouse,Accessories,3,2295.46,Canada
+O00493,C1050,2025-10-02,Monitor,Electronics,1,12023.3,Australia
+O00760,C1061,2025-10-02,Keyboard,Accessories,2,2712.31,United States
+O00289,C1154,2025-10-03,Notebook,Stationery,1,120.79,United Kingdom
+O00739,C1003,2025-10-03,Office Chair,Furniture,3,23653.21,Canada
+O00809,C1046,2025-10-04,Mouse,Accessories,3,2565.47,United States
+O00650,C1187,2025-10-05,Laptop,Electronics,1,63069.79,United States
+O00708,C1242,2025-10-05,Laptop,Electronics,3,143695.74,India
+O00864,C1101,2025-10-05,Office Chair,Furniture,1,8519.66,Canada
+O00788,C1114,2025-10-06,Monitor,Electronics,3,38768.12,India
+O00424,C1240,2025-10-07,Monitor,Electronics,1,12884.43,India
+O00181,C1100,2025-10-08,Mouse,Accessories,1,704.79,Canada
+O00631,C1038,2025-10-09,Laptop,Electronics,3,175765.14,United States
+O00678,C1033,2025-10-10,Keyboard,Accessories,3,5053.62,Canada
+O00926,C1175,2025-10-10,Office Chair,Furniture,2,15309.96,India
+O00812,C1084,2025-10-11,Headphones,Accessories,2,5299.88,Canada
+O00481,C1104,2025-10-12,Keyboard,Accessories,3,4722.26,India
+O00604,C1073,2025-10-12,Headphones,Accessories,2,5271.03,Australia
+O00696,C1019,2025-10-14,Notebook,Stationery,1,116.06,Canada
+O00671,C1205,2025-10-15,Monitor,Electronics,1,11792.6,Australia
+O00899,C1164,2025-10-15,Mouse,Accessories,1,737.1,Canada
+O00725,C1114,2025-10-17,Printer,Electronics,3,24485.61,India
+O00936,C1225,2025-10-17,Printer,Electronics,3,29040.84,Australia
+O00938,C1054,2025-10-17,Mouse,Accessories,3,2407.19,United Kingdom
+O00581,C1231,2025-10-18,Keyboard,Accessories,3,4821.11,India
+O00669,C1161,2025-10-18,Office Chair,Furniture,1,8857.96,United Kingdom
+O00748,C1085,2025-10-19,Printer,Electronics,2,19111.64,Australia
+O00958,C1031,2025-10-20,Laptop,Electronics,3,184548.44,United States
+O00818,C1158,2025-10-21,Printer,Electronics,3,25893.47,United Kingdom
+O00947,C1009,2025-10-21,Keyboard,Accessories,3,4272.09,Australia
+O00694,C1129,2025-10-22,Notebook,Stationery,3,352.16,Canada
+O00518,C1088,2025-10-23,Laptop,Electronics,3,186002.34,Australia
+O00200,C1110,2025-10-24,Notebook,Stationery,3,382.45,United States
+O00593,C1194,2025-10-24,Headphones,Accessories,2,5314.43,United Kingdom
+O00775,C1224,2025-10-24,Office Chair,Furniture,1,7604.89,United Kingdom
+O00924,C1159,2025-10-24,Mouse,Accessories,3,2442.17,United States
+O00145,C1079,2025-10-25,Laptop,Electronics,2,121418.25,United States
+O00800,C1118,2025-10-25,Keyboard,Accessories,1,1621.39,Canada
+O00116,C1064,2025-10-26,Office Chair,Furniture,1,7353.83,United Kingdom
+O00808,C1135,2025-10-26,Office Chair,Furniture,2,17733.17,Australia
+O00854,C1137,2025-10-26,Notebook,Stationery,1,102.16,United Kingdom
+O00991,C1019,2025-10-26,Monitor,Electronics,3,31534.03,United Kingdom
+O00687,C1147,2025-10-27,Office Chair,Furniture,2,19077.82,United Kingdom
+O00720,C1099,2025-10-27,Laptop,Electronics,2,106182.12,India
+O00817,C1161,2025-10-27,Notebook,Stationery,3,317.8,Australia
+O00974,C1174,2025-10-27,Monitor,Electronics,2,22258.47,India
+O00551,C1134,2025-10-29,Office Chair,Furniture,2,18076.45,United States
+O00577,C1228,2025-10-29,Headphones,Accessories,1,2305.36,Canada
+O00619,C1158,2025-10-30,Monitor,Electronics,2,23378.94,Canada
+O00823,C1142,2025-10-30,Headphones,Accessories,1,2357.5,United Kingdom
+O00882,C1231,2025-10-30,Office Chair,Furniture,2,18835.24,United Kingdom
+O00087,C1049,2025-10-31,Headphones,Accessories,1,2864.16,Australia
+O00448,C1101,2025-11-01,Notebook,Stationery,1,132.9,Canada
+O00883,C1031,2025-11-01,Laptop,Electronics,1,53248.27,Canada
+O00574,C1107,2025-11-02,Keyboard,Accessories,3,4242.49,United Kingdom
+O00860,C1232,2025-11-07,Keyboard,Accessories,1,1359.39,India
+O00638,C1126,2025-11-08,Printer,Electronics,2,19267.99,Australia
+O00930,C1235,2025-11-08,Headphones,Accessories,2,4981.96,United Kingdom
+O00112,C1062,2025-11-09,Monitor,Electronics,2,20962.38,United Kingdom
+O00596,C1118,2025-11-09,Printer,Electronics,3,26030.71,United States
+O00651,C1033,2025-11-09,Laptop,Electronics,1,51956.36,United Kingdom
+O00744,C1057,2025-11-09,Laptop,Electronics,2,95731.46,Australia
+O00536,C1187,2025-11-11,Monitor,Electronics,2,23381.0,Australia
+O00617,C1104,2025-11-11,Office Chair,Furniture,2,18136.96,India
+O00549,C1061,2025-11-12,Printer,Electronics,2,18111.01,United States
+O00827,C1205,2025-11-12,Monitor,Electronics,1,12285.32,India
+O00607,C1122,2025-11-13,Headphones,Accessories,2,5037.22,United Kingdom
+O00512,C1131,2025-11-16,Office Chair,Furniture,2,18927.75,Australia
+O00711,C1024,2025-11-17,Mouse,Accessories,3,2187.64,India
+O00227,C1124,2025-11-18,Laptop,Electronics,3,173975.81,Canada
+O00531,C1107,2025-11-18,Headphones,Accessories,1,2456.61,United States
+O00730,C1175,2025-11-18,Mouse,Accessories,3,2331.42,India
+O00737,C1062,2025-11-18,Headphones,Accessories,1,2134.16,United Kingdom
+O00526,C1049,2025-11-19,Laptop,Electronics,1,54193.9,Canada
+O00637,C1183,2025-11-19,Notebook,Stationery,1,115.48,United States
+O00722,C1245,2025-11-19,Monitor,Electronics,2,25569.64,United States
+O00858,C1237,2025-11-22,Keyboard,Accessories,3,4009.72,Canada
+O00611,C1122,2025-11-23,Monitor,Electronics,1,10256.09,United Kingdom
+O00740,C1195,2025-11-26,Laptop,Electronics,2,124346.99,Canada
+O00598,C1027,2025-11-27,Keyboard,Accessories,3,4242.92,Australia
+O00508,C1140,2025-11-28,Office Chair,Furniture,3,25035.43,Australia
+O00803,C1140,2025-11-28,Printer,Electronics,1,9653.22,India
+O00524,C1234,2025-12-01,Notebook,Stationery,3,306.11,United States
+O00896,C1219,2025-12-02,Notebook,Stationery,2,265.8,India
+O00271,C1145,2025-12-03,Office Chair,Furniture,1,8031.72,India
+O00444,C1183,2025-12-04,Monitor,Electronics,1,10553.94,Australia
+O00952,C1121,2025-12-04,Mouse,Accessories,3,2507.17,United States
+O00692,C1137,2025-12-09,Headphones,Accessories,2,5744.76,United Kingdom
+O00542,C1152,2025-12-10,Laptop,Electronics,2,110196.83,United Kingdom
+O00558,C1224,2025-12-10,Monitor,Electronics,1,13005.69,United States
+O00540,C1061,2025-12-12,Headphones,Accessories,3,7746.22,Canada
+O00761,C1110,2025-12-12,Mouse,Accessories,3,2614.57,Canada
+O00506,C1164,2025-12-14,Monitor,Electronics,1,11232.28,Australia
+O00527,C1117,2025-12-16,Laptop,Electronics,2,118293.68,United Kingdom
+O00749,C1110,2025-12-17,Mouse,Accessories,3,2512.29,India
+O00975,C1009,2025-12-18,Printer,Electronics,2,19581.9,Australia
+O00721,C1201,2025-12-21,Office Chair,Furniture,2,18443.37,Canada
+O00884,C1160,2025-12-22,Mouse,Accessories,3,2358.32,United Kingdom
+O00712,C1017,2025-12-23,Laptop,Electronics,1,59061.99,Canada
+O00731,C1234,2025-12-23,Keyboard,Accessories,2,2556.61,Canada
+O00869,C1195,2025-12-23,Office Chair,Furniture,1,8964.84,United Kingdom
+O00874,C1186,2025-12-23,Mouse,Accessories,2,1746.68,Canada
+O00614,C1063,2025-12-24,Office Chair,Furniture,3,25990.15,India
+O00565,C1003,2025-12-25,Office Chair,Furniture,2,16314.07,Canada
+O00796,C1104,2025-12-26,Mouse,Accessories,1,691.68,United Kingdom
+O00519,C1106,2025-12-30,Office Chair,Furniture,1,9735.75,United States
+O00452,C1030,2025-12-31,Mouse,Accessories,1,824.19,Canada
+O00455,C1139,2025-12-31,Notebook,Stationery,2,266.42,India
+O00496,C1140,2025-12-31,Keyboard,Accessories,3,4284.19,United States
+O00603,C1106,2025-12-31,Office Chair,Furniture,1,8913.23,United Kingdom
+O00659,C1117,2025-12-31,Headphones,Accessories,2,4371.02,United States
+O00668,C1063,2025-12-31,Notebook,Stationery,3,357.84,Canada
+O00691,C1088,2025-12-31,Keyboard,Accessories,2,3405.94,United States
+O00706,C1139,2025-12-31,Notebook,Stationery,3,384.38,Australia
+O00851,C1158,2025-12-31,Laptop,Electronics,3,165082.26,Australia
+O00865,C1096,2025-12-31,Monitor,Electronics,1,11050.94,India
+O00877,C1030,2025-12-31,Keyboard,Accessories,3,4718.99,Canada
+O00900,C1219,2025-12-31,Mouse,Accessories,3,2658.24,United Kingdom
+O00944,C1126,2025-12-31,Keyboard,Accessories,3,4121.33,India
